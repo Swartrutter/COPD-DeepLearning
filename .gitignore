@@ -1,0 +1,62 @@
+# Raw and processed research data
+01-Data_Raw/
+02-Data_Processed/
+
+# Generated plots, presentations, and report visual assets
+04-Plots/
+*.pptx
+*.ppt
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.svg
+
+# Large scientific / tabular artifacts
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.parquet
+*.feather
+*.xpt
+*.XPT
+*.sas7bdat
+*.SAS7BDAT
+*.xlsx
+*.xls
+
+# Logs and transient run outputs
+*.log
+step*_log*.txt
+preview.txt
+check_*.txt
+*_cols.txt
+*_labels.txt
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Notebook and editor checkpoints
+.ipynb_checkpoints/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Keep small report scripts and markdown summaries trackable.
+!05-Agent_Guidance/reports/*.py
+!05-Agent_Guidance/reports/*.ps1
+!05-Agent_Guidance/reports/*.md
